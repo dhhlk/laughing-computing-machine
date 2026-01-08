@@ -1,0 +1,7 @@
+pyproject.toml
+setup.py
+rmath/__init__.py
+rmath.egg-info/PKG-INFO
+rmath.egg-info/SOURCES.txt
+rmath.egg-info/dependency_links.txt
+rmath.egg-info/top_level.txt
